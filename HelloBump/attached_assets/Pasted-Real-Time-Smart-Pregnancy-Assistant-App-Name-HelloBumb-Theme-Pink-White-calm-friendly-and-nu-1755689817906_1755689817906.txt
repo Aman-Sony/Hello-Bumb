@@ -1,0 +1,111 @@
+Real-Time Smart Pregnancy Assistant
+
+App Name: HelloBumb
+Theme: Pink & White (calm, friendly, and nurturing aesthetic)
+AI Assistant Name: SuperMom
+
+General Guidelines:
+
+The app should not use a navigation bar.
+
+Instead, use a collapsible user profile picture in the top corner.
+
+When tapped, it expands into a dropdown menu with core features:
+
+Medication Record
+
+Diet Plan
+
+Due Date Tracker
+
+Sleep Tracker
+
+Personal Diary Notes
+
+Doctor Messaging
+
+AI Assistant (SuperMom)
+
+Core Features:
+
+Login Page
+
+Two login paths: Patient or Bystander (e.g., father/husband).
+
+Patient Interface
+
+After login → show an MCQ-style questionnaire to understand medical history:
+
+Past medications
+
+Pre-existing health issues
+
+Months/weeks till due date
+
+Lifestyle-related questions (sleep, exercise, etc.)
+
+After questionnaire → page for uploading hospital documents (e.g., prescriptions, reports).
+
+Dashboard (main interface):
+
+Dynamic daily advice (updates as pregnancy progresses).
+
+Diet plan recommendations.
+
+Safe exercises for current trimester.
+
+Medication tracker & reminders.
+
+Sleep tracker (manual input + visualization).
+
+Personal diary section to write daily notes.
+
+SuperMom AI chat assistant for asking questions (chat-like UI).
+
+Doctor messaging system (secure, patient-to-doctor chat).
+
+Bystander Interface
+
+Similar onboarding questionnaire + document upload.
+
+Ability to connect with patient via unique PIN number.
+
+Once connected, bystander can view:
+
+Advice & recommendations given to the patient
+
+Patient’s notes/records (if shared)
+
+Supports messaging with doctor & patient.
+
+Doctor Messaging System
+
+Secure chat functionality.
+
+Patients and bystanders can reach out directly.
+
+Engagement & Design:
+
+Color scheme: Pink (primary), White (secondary), with soft gradients for warmth.
+
+Interface style: Minimalistic, modern, and empathetic UI (not clinical or overwhelming).
+
+Interactive elements:
+
+Animated cards for daily tips and reminders.
+
+Smooth transitions when switching between features.
+
+Profile dropdown menu: Rounded design, large profile photo, dropdown with essential features.
+
+AI Chat (SuperMom): Friendly chat interface with suggestion bubbles (quick questions like “What should I eat today?”, “Is this symptom normal?”).
+
+Special Notes:
+
+Make the patient experience personal and supportive, not just medical.
+
+Keep bystander interface simpler but allow strong patient connection.
+
+All trackers (sleep, medication, diary) should have visual progress charts.
+
+Focus only on interface design for now (dummy data + static flows, no backend logic).
